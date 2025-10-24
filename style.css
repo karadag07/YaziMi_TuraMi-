@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to right, gray 50%, black 50%);
+    height: 100vh;
+}
+
+.container {
+    width: 400px;
+    height: 500px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    padding: 50px;
+    border-radius: 20px;
+    perspective: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+}
+
+.durum {
+    align-self: flex-end;
+    line-height: 20px;
+    font-size: 17px;
+}
+
+.coin {
+    width: 150px;
+    height: 150px;
+    margin: 50px auto;
+    position: relative;
+    transform-style: preserve-3d;
+}
+
+.coin img {
+    height: 100%;
+    width: 100%;
+}
+
+.yazi {
+    transform: rotateX(180deg);
+}
+
+.buttons {
+    margin: 0 auto;
+    width: 275px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.yazi,
+.tura {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    backface-visibility: hidden;
+
+}
+
+
+#flip-button {
+    padding: 10px 40px;
+    background-color: black;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+
+#flip-button:disabled {
+    background-color: red;
+    color: black;
+    opacity: 0.6;
+}
+
+#reset-button:disabled {
+    background-color: red;
+    color: black;
+    opacity: 0.6;
+}
+
+#reset-button {
+    padding: 7px 22px;
+    background-color: gray;
+    border: none;
+    border-radius: 8px;
+    color: black;
+    cursor: pointer;
+    padding: 10px 40px;
+
+}
+
+footer {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+
+footer p a {
+    color: white;
+
+}
+
+
+@keyframes spin-yazi {
+    0% {
+        transform: rotateX(0);
+    }
+
+    100% {
+        transform: rotateX(1980deg);
+    }
+}
+
+@keyframes spin-tura {
+    0% {
+        transform: rotateX(0);
+    }
+
+    100% {
+        transform: rotateX(2160deg);
+    }
+}
